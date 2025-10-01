@@ -1,0 +1,4 @@
+<form (submit)="submit()" class="d-flex gap-2">
+  <input class="form-control" [(ngModel)]="title" name="title" placeholder="Post Title" />
+  <button class="btn btn-success">{{ editingPost ? 'Save' : 'Add Post' }}</button>
+</form>
